@@ -1,9 +1,9 @@
 # Minecraft-Killer
-Esse código é informativo, não foi feito para operações não autorizadas, foi feito apenas pra testes e para achar vulnerabilidades em servidores de minecraft.
+Esse código não foi feito para ser usado de má fé, ele foi feito para simular ataques reais em seu servidor ou em uma ativide autorizada para conseguir ver a resistência do servidor e previni-lo de ataques reais
 
 - Como funciona
 
-Ele loga no servidor escolhido com várias contas fake, força o servidor a autorizar os bots desse código como fosse uma conta real, depois de logado ele faz processos pesados com as contas fakes logadas para sobrecarregar o processador e a memória ram assim crashando o servidor.
+Ele tenta estabelecer seções automatizadas para que depois disso, ele fazer vários processos pesados assim sobrecarregando o processador e a memória ram.
 
 - Requisitos
 
